@@ -6,7 +6,7 @@
 
 **Recommended test.** Randomize eligible cellular campaign records after five unanswered or non-converting attempts. Compare stopping with the usual outreach policy, then measure 30-day subscriptions and contact attempts per assigned record.
 
-[View the decision memo](campaign_recommendation.pdf) · [Read the executed notebook](campaign_cleaning.ipynb) · [Inspect the ranked segments](data/ranked_segments.csv) · [Download the interactive preview](dashboard_preview.html?raw=true)
+[View the decision memo](campaign_recommendation.pdf) · [Read the executed notebook](campaign_cleaning.ipynb) · [Inspect the ranked segments](data/ranked_segments.csv) · [Get the interactive preview](dashboard_preview.html) · [Read the SQL](analysis.sql)
 
 ![Conversion by contact band overall and separately for cellular, telephone and unknown contact type](charts/conversion_by_band_and_channel.png)
 
@@ -22,12 +22,12 @@ The file contains campaign records from a Portuguese bank between May 2008 and N
 
 ## Open the report
 
-Clone this repository or download its complete ZIP so the Power BI report and semantic-model folders stay together. Open **`power_bi/Bank Campaign Conversion.pbip`** in current Power BI Desktop on Windows. If the first open shows blank results, select **Home → Refresh** to load the embedded SQL snapshot. The local project uses Power BI Project (PBIP), enhanced report (PBIR) and an imported semantic model. See Microsoft's project instructions if your installed build requires enabling preview options. [Power BI Desktop projects](https://learn.microsoft.com/en-us/power-bi/developer/projects/projects-overview) · [Desktop requirements](https://learn.microsoft.com/en-us/power-bi/fundamentals/desktop-get-the-desktop)
+Clone this repository or download its complete ZIP so the Power BI report and semantic-model folders stay together. Open **`power_bi/Bank Campaign Conversion.pbip`** in current Power BI Desktop on Windows. On a fresh download, select **Home → Refresh** to load the embedded SQL snapshot. The local project uses Power BI Project (PBIP), enhanced report (PBIR) and an imported semantic model. See Microsoft's project instructions if your installed build requires enabling preview options. [Power BI Desktop projects](https://learn.microsoft.com/en-us/power-bi/developer/projects/projects-overview) · [Desktop requirements](https://learn.microsoft.com/en-us/power-bi/fundamentals/desktop-get-the-desktop)
 
 - **Campaign performance** includes four KPI cards, conversion by attempt band with denominators, a scatter plot of attempts versus conversion, and a scrollable ranked segment table. The scatter plot sizes each segment by its eligible records. Each chart includes eligible counts in its tooltips.
 - **Timing and contact history** compares months of the year and prior-contact groups with denominator tables.
 - Both pages have contact-type and prior-outcome slicers. Each page has its own selections. Clear both slicers on the performance page to return to the all-record view. The ranked table uses the full-data 11.70% benchmark and 100-record threshold, so filtering the table can leave gaps between historical ranks.
-- Open **`dashboard_preview.html`** for a browser-based view of the same SQL data and filters. It also works offline.
+- For the [interactive preview](dashboard_preview.html), click **Download raw file** (the download arrow), then open the downloaded HTML in your browser. The preview uses the same SQL data and works offline.
 
 The PBIR document files pass Microsoft's public JSON schemas. The embedded model data was decoded and reconciled to the SQLite data and filter subsets. A Windows Power BI Desktop session is still needed to verify the native rendering and refresh in the application.
 
