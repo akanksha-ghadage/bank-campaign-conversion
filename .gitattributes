@@ -1,0 +1,5 @@
+*.pdf binary
+*.png binary
+*.gz binary
+data/bank-full.csv -text
+data/bank-names.txt -text

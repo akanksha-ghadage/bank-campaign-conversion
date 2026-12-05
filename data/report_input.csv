@@ -1,0 +1,400 @@
+contact_type,band_sort,band_label,prior_outcome,last_contact_month,month_sort,prior_contact_group,eligible_records,subscribed_records,contact_attempts,outreach_rank
+cellular,1,1,failure,jan,1,previously contacted,158,8,158,
+cellular,1,1,failure,feb,2,previously contacted,229,33,229,
+cellular,1,1,failure,mar,3,previously contacted,27,11,27,
+cellular,1,1,failure,apr,4,previously contacted,357,40,357,
+cellular,1,1,failure,may,5,previously contacted,752,63,752,
+cellular,1,1,failure,jun,6,previously contacted,73,20,73,
+cellular,1,1,failure,jul,7,previously contacted,46,17,46,
+cellular,1,1,failure,aug,8,previously contacted,122,37,122,
+cellular,1,1,failure,sep,9,previously contacted,59,21,59,
+cellular,1,1,failure,oct,10,previously contacted,77,30,77,
+cellular,1,1,failure,nov,11,previously contacted,381,32,381,
+cellular,1,1,failure,dec,12,previously contacted,20,5,20,
+cellular,1,1,other,jan,1,previously contacted,65,7,65,
+cellular,1,1,other,feb,2,previously contacted,70,8,70,
+cellular,1,1,other,mar,3,previously contacted,18,9,18,
+cellular,1,1,other,apr,4,previously contacted,97,17,97,
+cellular,1,1,other,may,5,previously contacted,177,22,177,
+cellular,1,1,other,jun,6,previously contacted,31,13,31,
+cellular,1,1,other,jul,7,previously contacted,13,6,13,
+cellular,1,1,other,aug,8,previously contacted,38,14,38,
+cellular,1,1,other,sep,9,previously contacted,19,8,19,
+cellular,1,1,other,oct,10,previously contacted,30,10,30,
+cellular,1,1,other,nov,11,previously contacted,90,9,90,
+cellular,1,1,other,dec,12,previously contacted,6,3,6,
+cellular,1,1,success,jan,1,previously contacted,36,23,36,
+cellular,1,1,success,feb,2,previously contacted,84,58,84,
+cellular,1,1,success,mar,3,previously contacted,27,21,27,
+cellular,1,1,success,apr,4,previously contacted,81,51,81,
+cellular,1,1,success,may,5,previously contacted,118,66,118,
+cellular,1,1,success,jun,6,previously contacted,59,39,59,
+cellular,1,1,success,jul,7,previously contacted,34,27,34,
+cellular,1,1,success,aug,8,previously contacted,97,61,97,
+cellular,1,1,success,sep,9,previously contacted,72,61,72,
+cellular,1,1,success,oct,10,previously contacted,77,55,77,
+cellular,1,1,success,nov,11,previously contacted,67,39,67,
+cellular,1,1,success,dec,12,previously contacted,20,14,20,
+cellular,1,1,unknown,jan,1,never previously contacted,464,37,464,
+cellular,1,1,unknown,feb,2,never previously contacted,673,112,673,
+cellular,1,1,unknown,mar,3,never previously contacted,125,75,125,
+cellular,1,1,unknown,apr,4,never previously contacted,853,206,853,
+cellular,1,1,unknown,may,5,never previously contacted,1375,172,1375,
+cellular,1,1,unknown,jun,6,never previously contacted,236,93,236,
+cellular,1,1,unknown,jul,7,never previously contacted,1733,136,1733,
+cellular,1,1,unknown,aug,8,never previously contacted,650,120,650,
+cellular,1,1,unknown,sep,9,never previously contacted,107,54,107,
+cellular,1,1,unknown,oct,10,never previously contacted,152,56,152,
+cellular,1,1,unknown,oct,10,previously contacted,2,1,2,
+cellular,1,1,unknown,nov,11,never previously contacted,1290,116,1290,
+cellular,1,1,unknown,dec,12,never previously contacted,27,11,27,
+cellular,2,2–3,failure,jan,1,previously contacted,101,2,225,
+cellular,2,2–3,failure,feb,2,previously contacted,180,20,407,
+cellular,2,2–3,failure,mar,3,previously contacted,31,14,68,
+cellular,2,2–3,failure,apr,4,previously contacted,294,22,671,
+cellular,2,2–3,failure,may,5,previously contacted,602,51,1368,
+cellular,2,2–3,failure,jun,6,previously contacted,33,14,73,
+cellular,2,2–3,failure,jul,7,previously contacted,36,13,83,
+cellular,2,2–3,failure,aug,8,previously contacted,80,26,182,
+cellular,2,2–3,failure,sep,9,previously contacted,37,14,80,
+cellular,2,2–3,failure,oct,10,previously contacted,44,12,98,
+cellular,2,2–3,failure,nov,11,previously contacted,282,21,628,
+cellular,2,2–3,failure,dec,12,previously contacted,11,5,26,
+cellular,2,2–3,other,jan,1,previously contacted,57,3,128,
+cellular,2,2–3,other,feb,2,previously contacted,106,12,251,
+cellular,2,2–3,other,mar,3,previously contacted,10,4,23,
+cellular,2,2–3,other,apr,4,previously contacted,107,12,253,
+cellular,2,2–3,other,may,5,previously contacted,225,23,532,
+cellular,2,2–3,other,jun,6,previously contacted,21,10,50,
+cellular,2,2–3,other,jul,7,previously contacted,17,14,38,
+cellular,2,2–3,other,aug,8,previously contacted,30,13,76,
+cellular,2,2–3,other,sep,9,previously contacted,19,10,46,
+cellular,2,2–3,other,oct,10,previously contacted,17,7,37,
+cellular,2,2–3,other,nov,11,previously contacted,73,9,161,
+cellular,2,2–3,other,dec,12,previously contacted,8,4,22,
+cellular,2,2–3,success,jan,1,previously contacted,13,5,28,
+cellular,2,2–3,success,feb,2,previously contacted,39,30,88,
+cellular,2,2–3,success,mar,3,previously contacted,21,18,47,
+cellular,2,2–3,success,apr,4,previously contacted,28,13,62,
+cellular,2,2–3,success,may,5,previously contacted,72,37,165,
+cellular,2,2–3,success,jun,6,previously contacted,47,36,102,
+cellular,2,2–3,success,jul,7,previously contacted,45,30,99,
+cellular,2,2–3,success,aug,8,previously contacted,88,59,206,
+cellular,2,2–3,success,sep,9,previously contacted,42,32,94,
+cellular,2,2–3,success,oct,10,previously contacted,37,29,87,
+cellular,2,2–3,success,nov,11,previously contacted,52,30,116,
+cellular,2,2–3,success,dec,12,previously contacted,20,14,49,
+cellular,2,2–3,unknown,jan,1,never previously contacted,316,34,701,2
+cellular,2,2–3,unknown,feb,2,never previously contacted,590,86,1362,2
+cellular,2,2–3,unknown,mar,3,never previously contacted,103,50,227,2
+cellular,2,2–3,unknown,apr,4,never previously contacted,650,127,1495,2
+cellular,2,2–3,unknown,may,5,never previously contacted,1125,128,2612,2
+cellular,2,2–3,unknown,jun,6,never previously contacted,167,70,380,2
+cellular,2,2–3,unknown,jun,6,previously contacted,1,0,3,2
+cellular,2,2–3,unknown,jul,7,never previously contacted,2212,174,5239,2
+cellular,2,2–3,unknown,aug,8,never previously contacted,2463,170,5495,2
+cellular,2,2–3,unknown,sep,9,never previously contacted,79,28,180,2
+cellular,2,2–3,unknown,oct,10,never previously contacted,95,41,209,2
+cellular,2,2–3,unknown,oct,10,previously contacted,1,0,3,2
+cellular,2,2–3,unknown,nov,11,never previously contacted,953,68,2168,2
+cellular,2,2–3,unknown,dec,12,never previously contacted,40,22,92,2
+cellular,3,4–5,failure,jan,1,previously contacted,11,0,49,11
+cellular,3,4–5,failure,feb,2,previously contacted,53,3,230,11
+cellular,3,4–5,failure,mar,3,previously contacted,6,2,25,11
+cellular,3,4–5,failure,apr,4,previously contacted,38,6,167,11
+cellular,3,4–5,failure,may,5,previously contacted,133,12,578,11
+cellular,3,4–5,failure,jun,6,previously contacted,9,2,39,11
+cellular,3,4–5,failure,jul,7,previously contacted,10,4,45,11
+cellular,3,4–5,failure,aug,8,previously contacted,13,2,58,11
+cellular,3,4–5,failure,sep,9,previously contacted,2,1,9,11
+cellular,3,4–5,failure,oct,10,previously contacted,6,3,26,11
+cellular,3,4–5,failure,nov,11,previously contacted,55,2,238,11
+cellular,3,4–5,failure,dec,12,previously contacted,2,0,10,11
+cellular,3,4–5,other,jan,1,previously contacted,6,1,25,
+cellular,3,4–5,other,feb,2,previously contacted,27,0,122,
+cellular,3,4–5,other,mar,3,previously contacted,3,2,12,
+cellular,3,4–5,other,apr,4,previously contacted,28,2,121,
+cellular,3,4–5,other,may,5,previously contacted,84,4,370,
+cellular,3,4–5,other,jun,6,previously contacted,3,3,13,
+cellular,3,4–5,other,jul,7,previously contacted,5,3,21,
+cellular,3,4–5,other,aug,8,previously contacted,5,2,23,
+cellular,3,4–5,other,sep,9,previously contacted,5,3,22,
+cellular,3,4–5,other,oct,10,previously contacted,2,1,10,
+cellular,3,4–5,other,nov,11,previously contacted,12,2,52,
+cellular,3,4–5,other,dec,12,previously contacted,4,2,18,
+cellular,3,4–5,success,jan,1,previously contacted,4,4,17,
+cellular,3,4–5,success,feb,2,previously contacted,8,5,33,
+cellular,3,4–5,success,apr,4,previously contacted,8,6,34,
+cellular,3,4–5,success,may,5,previously contacted,16,3,69,
+cellular,3,4–5,success,jun,6,previously contacted,4,2,17,
+cellular,3,4–5,success,jul,7,previously contacted,4,2,17,
+cellular,3,4–5,success,aug,8,previously contacted,4,2,17,
+cellular,3,4–5,success,sep,9,previously contacted,4,2,17,
+cellular,3,4–5,success,oct,10,previously contacted,6,3,26,
+cellular,3,4–5,success,nov,11,previously contacted,7,4,33,
+cellular,3,4–5,success,dec,12,previously contacted,5,2,22,
+cellular,3,4–5,unknown,jan,1,never previously contacted,26,3,109,4
+cellular,3,4–5,unknown,feb,2,never previously contacted,141,17,630,4
+cellular,3,4–5,unknown,mar,3,never previously contacted,24,12,100,4
+cellular,3,4–5,unknown,apr,4,never previously contacted,124,24,539,4
+cellular,3,4–5,unknown,may,5,never previously contacted,330,38,1455,4
+cellular,3,4–5,unknown,jun,6,never previously contacted,30,10,128,4
+cellular,3,4–5,unknown,jul,7,never previously contacted,825,77,3595,4
+cellular,3,4–5,unknown,aug,8,never previously contacted,1194,74,5040,4
+cellular,3,4–5,unknown,aug,8,previously contacted,1,1,4,4
+cellular,3,4–5,unknown,sep,9,never previously contacted,11,5,48,4
+cellular,3,4–5,unknown,oct,10,never previously contacted,9,1,40,4
+cellular,3,4–5,unknown,nov,11,never previously contacted,172,16,754,4
+cellular,3,4–5,unknown,dec,12,never previously contacted,3,1,14,4
+cellular,4,6+,failure,jan,1,previously contacted,2,0,13,12
+cellular,4,6+,failure,feb,2,previously contacted,25,0,175,12
+cellular,4,6+,failure,mar,3,previously contacted,2,0,12,12
+cellular,4,6+,failure,apr,4,previously contacted,10,0,82,12
+cellular,4,6+,failure,may,5,previously contacted,82,2,588,12
+cellular,4,6+,failure,jun,6,previously contacted,5,2,33,12
+cellular,4,6+,failure,jul,7,previously contacted,4,0,30,12
+cellular,4,6+,failure,aug,8,previously contacted,1,1,8,12
+cellular,4,6+,failure,sep,9,previously contacted,3,0,24,12
+cellular,4,6+,failure,oct,10,previously contacted,1,0,6,12
+cellular,4,6+,failure,nov,11,previously contacted,21,0,143,12
+cellular,4,6+,failure,dec,12,previously contacted,3,0,19,12
+cellular,4,6+,other,jan,1,previously contacted,1,0,6,13
+cellular,4,6+,other,feb,2,previously contacted,23,1,165,13
+cellular,4,6+,other,mar,3,previously contacted,2,0,17,13
+cellular,4,6+,other,apr,4,previously contacted,7,2,47,13
+cellular,4,6+,other,may,5,previously contacted,54,2,421,13
+cellular,4,6+,other,jun,6,previously contacted,1,1,6,13
+cellular,4,6+,other,jul,7,previously contacted,4,1,30,13
+cellular,4,6+,other,aug,8,previously contacted,4,0,35,13
+cellular,4,6+,other,sep,9,previously contacted,3,1,22,13
+cellular,4,6+,other,nov,11,previously contacted,10,0,73,13
+cellular,4,6+,success,jan,1,previously contacted,2,0,14,
+cellular,4,6+,success,feb,2,previously contacted,2,1,13,
+cellular,4,6+,success,mar,3,previously contacted,1,0,7,
+cellular,4,6+,success,apr,4,previously contacted,3,3,20,
+cellular,4,6+,success,may,5,previously contacted,11,3,78,
+cellular,4,6+,success,jun,6,previously contacted,4,2,24,
+cellular,4,6+,success,jul,7,previously contacted,4,2,25,
+cellular,4,6+,success,aug,8,previously contacted,6,4,44,
+cellular,4,6+,success,sep,9,previously contacted,2,1,13,
+cellular,4,6+,success,oct,10,previously contacted,1,0,6,
+cellular,4,6+,success,nov,11,previously contacted,1,0,8,
+cellular,4,6+,success,dec,12,previously contacted,2,1,15,
+cellular,4,6+,unknown,jan,1,never previously contacted,3,2,24,1
+cellular,4,6+,unknown,feb,2,never previously contacted,112,13,904,1
+cellular,4,6+,unknown,mar,3,never previously contacted,17,4,164,1
+cellular,4,6+,unknown,apr,4,never previously contacted,42,2,310,1
+cellular,4,6+,unknown,may,5,never previously contacted,175,7,1284,1
+cellular,4,6+,unknown,jun,6,never previously contacted,5,3,31,1
+cellular,4,6+,unknown,jul,7,never previously contacted,775,49,8701,1
+cellular,4,6+,unknown,aug,8,never previously contacted,1154,65,11303,1
+cellular,4,6+,unknown,sep,9,never previously contacted,2,0,15,1
+cellular,4,6+,unknown,nov,11,never previously contacted,74,3,509,1
+cellular,4,6+,unknown,dec,12,never previously contacted,3,2,23,1
+telephone,1,1,failure,jan,1,previously contacted,8,0,8,
+telephone,1,1,failure,feb,2,previously contacted,15,4,15,
+telephone,1,1,failure,mar,3,previously contacted,3,0,3,
+telephone,1,1,failure,apr,4,previously contacted,12,2,12,
+telephone,1,1,failure,may,5,previously contacted,35,0,35,
+telephone,1,1,failure,jun,6,previously contacted,6,3,6,
+telephone,1,1,failure,jul,7,previously contacted,2,2,2,
+telephone,1,1,failure,aug,8,previously contacted,11,3,11,
+telephone,1,1,failure,sep,9,previously contacted,10,3,10,
+telephone,1,1,failure,oct,10,previously contacted,10,4,10,
+telephone,1,1,failure,nov,11,previously contacted,16,0,16,
+telephone,1,1,failure,dec,12,previously contacted,2,1,2,
+telephone,1,1,other,jan,1,previously contacted,3,0,3,
+telephone,1,1,other,feb,2,previously contacted,3,0,3,
+telephone,1,1,other,apr,4,previously contacted,2,0,2,
+telephone,1,1,other,may,5,previously contacted,4,0,4,
+telephone,1,1,other,jun,6,previously contacted,5,0,5,
+telephone,1,1,other,jul,7,previously contacted,1,0,1,
+telephone,1,1,other,aug,8,previously contacted,3,0,3,
+telephone,1,1,other,sep,9,previously contacted,3,1,3,
+telephone,1,1,other,oct,10,previously contacted,4,1,4,
+telephone,1,1,other,nov,11,previously contacted,9,2,9,
+telephone,1,1,other,dec,12,previously contacted,2,2,2,
+telephone,1,1,success,jan,1,previously contacted,4,3,4,
+telephone,1,1,success,feb,2,previously contacted,4,2,4,
+telephone,1,1,success,mar,3,previously contacted,6,4,6,
+telephone,1,1,success,apr,4,previously contacted,6,4,6,
+telephone,1,1,success,may,5,previously contacted,7,5,7,
+telephone,1,1,success,jul,7,previously contacted,8,8,8,
+telephone,1,1,success,aug,8,previously contacted,4,3,4,
+telephone,1,1,success,sep,9,previously contacted,3,2,3,
+telephone,1,1,success,oct,10,previously contacted,3,3,3,
+telephone,1,1,success,nov,11,previously contacted,7,4,7,
+telephone,1,1,success,dec,12,previously contacted,1,1,1,
+telephone,1,1,unknown,jan,1,never previously contacted,31,1,31,
+telephone,1,1,unknown,feb,2,never previously contacted,63,11,63,
+telephone,1,1,unknown,mar,3,never previously contacted,11,6,11,
+telephone,1,1,unknown,apr,4,never previously contacted,52,7,52,
+telephone,1,1,unknown,may,5,never previously contacted,71,4,71,
+telephone,1,1,unknown,jun,6,never previously contacted,23,6,23,
+telephone,1,1,unknown,jul,7,never previously contacted,155,11,155,
+telephone,1,1,unknown,aug,8,never previously contacted,40,8,40,
+telephone,1,1,unknown,sep,9,never previously contacted,16,3,16,
+telephone,1,1,unknown,oct,10,never previously contacted,73,36,73,
+telephone,1,1,unknown,nov,11,never previously contacted,154,24,154,
+telephone,1,1,unknown,dec,12,never previously contacted,15,4,15,
+telephone,2,2–3,failure,jan,1,previously contacted,7,0,17,14
+telephone,2,2–3,failure,feb,2,previously contacted,16,0,36,14
+telephone,2,2–3,failure,mar,3,previously contacted,4,1,10,14
+telephone,2,2–3,failure,apr,4,previously contacted,23,4,56,14
+telephone,2,2–3,failure,may,5,previously contacted,45,2,105,14
+telephone,2,2–3,failure,jun,6,previously contacted,1,0,2,14
+telephone,2,2–3,failure,jul,7,previously contacted,5,2,11,14
+telephone,2,2–3,failure,aug,8,previously contacted,7,1,18,14
+telephone,2,2–3,failure,sep,9,previously contacted,2,1,4,14
+telephone,2,2–3,failure,oct,10,previously contacted,5,2,13,14
+telephone,2,2–3,failure,nov,11,previously contacted,21,2,50,14
+telephone,2,2–3,failure,dec,12,previously contacted,3,1,8,14
+telephone,2,2–3,other,jan,1,previously contacted,9,0,22,
+telephone,2,2–3,other,feb,2,previously contacted,10,0,23,
+telephone,2,2–3,other,mar,3,previously contacted,5,2,13,
+telephone,2,2–3,other,apr,4,previously contacted,6,2,14,
+telephone,2,2–3,other,may,5,previously contacted,17,0,41,
+telephone,2,2–3,other,jun,6,previously contacted,4,0,9,
+telephone,2,2–3,other,jul,7,previously contacted,1,1,2,
+telephone,2,2–3,other,aug,8,previously contacted,3,1,6,
+telephone,2,2–3,other,sep,9,previously contacted,2,1,4,
+telephone,2,2–3,other,oct,10,previously contacted,5,2,12,
+telephone,2,2–3,other,nov,11,previously contacted,7,0,17,
+telephone,2,2–3,other,dec,12,previously contacted,2,1,4,
+telephone,2,2–3,success,jan,1,previously contacted,4,3,9,
+telephone,2,2–3,success,feb,2,previously contacted,3,2,7,
+telephone,2,2–3,success,mar,3,previously contacted,3,1,7,
+telephone,2,2–3,success,apr,4,previously contacted,3,3,8,
+telephone,2,2–3,success,may,5,previously contacted,6,4,13,
+telephone,2,2–3,success,jun,6,previously contacted,2,0,5,
+telephone,2,2–3,success,jul,7,previously contacted,2,2,4,
+telephone,2,2–3,success,aug,8,previously contacted,6,3,12,
+telephone,2,2–3,success,sep,9,previously contacted,5,4,13,
+telephone,2,2–3,success,oct,10,previously contacted,6,4,14,
+telephone,2,2–3,success,nov,11,previously contacted,5,2,11,
+telephone,2,2–3,success,dec,12,previously contacted,2,2,5,
+telephone,2,2–3,unknown,jan,1,never previously contacted,46,4,108,9
+telephone,2,2–3,unknown,feb,2,never previously contacted,70,12,164,9
+telephone,2,2–3,unknown,mar,3,never previously contacted,8,3,17,9
+telephone,2,2–3,unknown,apr,4,never previously contacted,51,12,123,9
+telephone,2,2–3,unknown,may,5,never previously contacted,94,6,229,9
+telephone,2,2–3,unknown,jun,6,never previously contacted,22,4,48,9
+telephone,2,2–3,unknown,jul,7,never previously contacted,311,14,736,9
+telephone,2,2–3,unknown,aug,8,never previously contacted,78,7,173,9
+telephone,2,2–3,unknown,sep,9,never previously contacted,15,9,37,9
+telephone,2,2–3,unknown,oct,10,never previously contacted,20,3,46,9
+telephone,2,2–3,unknown,nov,11,never previously contacted,102,3,242,9
+telephone,2,2–3,unknown,dec,12,never previously contacted,3,2,6,9
+telephone,3,4–5,failure,jan,1,previously contacted,2,0,9,
+telephone,3,4–5,failure,feb,2,previously contacted,5,0,22,
+telephone,3,4–5,failure,apr,4,previously contacted,2,0,9,
+telephone,3,4–5,failure,may,5,previously contacted,21,1,93,
+telephone,3,4–5,failure,jun,6,previously contacted,2,1,9,
+telephone,3,4–5,failure,jul,7,previously contacted,1,0,4,
+telephone,3,4–5,failure,aug,8,previously contacted,1,0,5,
+telephone,3,4–5,failure,oct,10,previously contacted,1,0,4,
+telephone,3,4–5,failure,nov,11,previously contacted,9,0,39,
+telephone,3,4–5,other,jan,1,previously contacted,3,0,12,
+telephone,3,4–5,other,feb,2,previously contacted,6,0,26,
+telephone,3,4–5,other,apr,4,previously contacted,2,0,8,
+telephone,3,4–5,other,may,5,previously contacted,13,1,58,
+telephone,3,4–5,other,jun,6,previously contacted,1,1,5,
+telephone,3,4–5,other,jul,7,previously contacted,1,1,5,
+telephone,3,4–5,other,sep,9,previously contacted,3,0,14,
+telephone,3,4–5,other,nov,11,previously contacted,3,1,13,
+telephone,3,4–5,other,dec,12,previously contacted,1,0,4,
+telephone,3,4–5,success,jan,1,previously contacted,1,1,5,
+telephone,3,4–5,success,feb,2,previously contacted,3,1,14,
+telephone,3,4–5,success,mar,3,previously contacted,1,1,4,
+telephone,3,4–5,success,may,5,previously contacted,5,2,24,
+telephone,3,4–5,success,dec,12,previously contacted,1,0,5,
+telephone,3,4–5,unknown,jan,1,never previously contacted,10,0,41,10
+telephone,3,4–5,unknown,feb,2,never previously contacted,32,4,146,10
+telephone,3,4–5,unknown,mar,3,never previously contacted,6,1,27,10
+telephone,3,4–5,unknown,apr,4,never previously contacted,24,3,105,10
+telephone,3,4–5,unknown,may,5,never previously contacted,66,3,293,10
+telephone,3,4–5,unknown,jun,6,never previously contacted,8,1,35,10
+telephone,3,4–5,unknown,jul,7,never previously contacted,131,7,571,10
+telephone,3,4–5,unknown,aug,8,never previously contacted,38,3,166,10
+telephone,3,4–5,unknown,sep,9,never previously contacted,5,1,22,10
+telephone,3,4–5,unknown,oct,10,never previously contacted,3,1,12,10
+telephone,3,4–5,unknown,nov,11,never previously contacted,24,0,104,10
+telephone,4,6+,failure,feb,2,previously contacted,5,0,34,
+telephone,4,6+,failure,apr,4,previously contacted,1,1,6,
+telephone,4,6+,failure,may,5,previously contacted,16,0,112,
+telephone,4,6+,failure,jul,7,previously contacted,1,0,7,
+telephone,4,6+,failure,aug,8,previously contacted,1,0,6,
+telephone,4,6+,failure,sep,9,previously contacted,2,0,22,
+telephone,4,6+,failure,nov,11,previously contacted,2,0,14,
+telephone,4,6+,other,jan,1,previously contacted,1,0,6,
+telephone,4,6+,other,feb,2,previously contacted,6,0,49,
+telephone,4,6+,other,apr,4,previously contacted,3,0,20,
+telephone,4,6+,other,may,5,previously contacted,14,0,99,
+telephone,4,6+,other,jun,6,previously contacted,1,1,6,
+telephone,4,6+,other,oct,10,previously contacted,1,1,7,
+telephone,4,6+,other,nov,11,previously contacted,4,0,35,
+telephone,4,6+,other,dec,12,previously contacted,3,0,20,
+telephone,4,6+,success,mar,3,previously contacted,1,1,6,
+telephone,4,6+,success,may,5,previously contacted,1,0,6,
+telephone,4,6+,success,nov,11,previously contacted,1,0,8,
+telephone,4,6+,unknown,feb,2,never previously contacted,33,2,255,8
+telephone,4,6+,unknown,mar,3,never previously contacted,5,2,42,8
+telephone,4,6+,unknown,apr,4,never previously contacted,12,1,117,8
+telephone,4,6+,unknown,may,5,never previously contacted,45,3,340,8
+telephone,4,6+,unknown,jun,6,never previously contacted,5,3,47,8
+telephone,4,6+,unknown,jul,7,never previously contacted,233,13,2498,8
+telephone,4,6+,unknown,aug,8,never previously contacted,54,3,621,8
+telephone,4,6+,unknown,nov,11,never previously contacted,15,1,115,8
+telephone,4,6+,unknown,dec,12,never previously contacted,2,0,12,8
+unknown,1,1,failure,feb,2,previously contacted,1,1,1,
+unknown,1,1,failure,mar,3,previously contacted,2,1,2,
+unknown,1,1,failure,may,5,previously contacted,1,0,1,
+unknown,1,1,failure,jun,6,previously contacted,4,0,4,
+unknown,1,1,failure,jul,7,previously contacted,4,0,4,
+unknown,1,1,failure,aug,8,previously contacted,1,0,1,
+unknown,1,1,failure,sep,9,previously contacted,5,1,5,
+unknown,1,1,failure,oct,10,previously contacted,3,0,3,
+unknown,1,1,failure,nov,11,previously contacted,6,1,6,
+unknown,1,1,other,feb,2,previously contacted,1,0,1,
+unknown,1,1,other,may,5,previously contacted,3,2,3,
+unknown,1,1,other,jun,6,previously contacted,3,1,3,
+unknown,1,1,other,jul,7,previously contacted,4,0,4,
+unknown,1,1,other,aug,8,previously contacted,3,1,3,
+unknown,1,1,other,sep,9,previously contacted,7,1,7,
+unknown,1,1,other,oct,10,previously contacted,2,0,2,
+unknown,1,1,other,nov,11,previously contacted,2,0,2,
+unknown,1,1,success,jun,6,previously contacted,2,0,2,
+unknown,1,1,success,jul,7,previously contacted,2,1,2,
+unknown,1,1,success,aug,8,previously contacted,2,0,2,
+unknown,1,1,success,sep,9,previously contacted,4,0,4,
+unknown,1,1,success,oct,10,previously contacted,1,1,1,
+unknown,1,1,success,nov,11,previously contacted,1,1,1,
+unknown,1,1,unknown,jan,1,never previously contacted,9,1,9,7
+unknown,1,1,unknown,feb,2,never previously contacted,11,3,11,7
+unknown,1,1,unknown,mar,3,never previously contacted,5,3,5,7
+unknown,1,1,unknown,apr,4,never previously contacted,6,5,6,7
+unknown,1,1,unknown,may,5,never previously contacted,3228,103,3228,7
+unknown,1,1,unknown,jun,6,never previously contacted,1578,65,1578,7
+unknown,1,1,unknown,jul,7,never previously contacted,154,4,154,7
+unknown,1,1,unknown,aug,8,never previously contacted,40,3,40,7
+unknown,1,1,unknown,sep,9,never previously contacted,31,1,31,7
+unknown,1,1,unknown,oct,10,never previously contacted,44,16,44,7
+unknown,1,1,unknown,nov,11,never previously contacted,31,10,31,7
+unknown,1,1,unknown,dec,12,never previously contacted,3,0,3,7
+unknown,2,2–3,failure,nov,11,previously contacted,4,0,9,
+unknown,2,2–3,other,nov,11,previously contacted,1,0,2,
+unknown,2,2–3,unknown,may,5,never previously contacted,3358,122,7771,5
+unknown,2,2–3,unknown,jun,6,never previously contacted,1775,90,4206,5
+unknown,2,2–3,unknown,jul,7,never previously contacted,84,5,202,5
+unknown,2,2–3,unknown,aug,8,never previously contacted,3,0,6,5
+unknown,2,2–3,unknown,nov,11,never previously contacted,4,1,8,5
+unknown,3,4–5,unknown,may,5,never previously contacted,811,20,3520,6
+unknown,3,4–5,unknown,jun,6,never previously contacted,539,24,2355,6
+unknown,3,4–5,unknown,jul,7,never previously contacted,17,0,71,6
+unknown,3,4–5,unknown,aug,8,never previously contacted,1,1,4,6
+unknown,3,4–5,unknown,nov,11,never previously contacted,1,0,4,6
+unknown,4,6+,other,nov,11,previously contacted,1,0,7,
+unknown,4,6+,unknown,may,5,never previously contacted,574,14,5698,3
+unknown,4,6+,unknown,jun,6,never previously contacted,631,26,7100,3
+unknown,4,6+,unknown,jul,7,never previously contacted,11,1,111,3
+unknown,4,6+,unknown,aug,8,never previously contacted,1,0,15,3

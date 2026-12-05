@@ -1,0 +1,202 @@
+{
+  "name": "Bank Campaign Conversion",
+  "compatibilityLevel": 1600,
+  "model": {
+    "culture": "en-US",
+    "sourceQueryCulture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "discourageImplicitMeasures": true,
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"Campaign\"]"
+      },
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      }
+    ],
+    "tables": [
+      {
+        "name": "Campaign",
+        "description": "Additive SQLite aggregates of eligible campaign records. One cell per channel, band, prior outcome, last month and prior-contact group.",
+        "lineageTag": "c94f5584-39fc-55aa-9ce8-cfb727ada53f",
+        "columns": [
+          {
+            "name": "Contact type",
+            "sourceColumn": "Contact type",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "lineageTag": "90771e51-78de-5e25-881c-c0cea1d4dc8e"
+          },
+          {
+            "name": "Band sort",
+            "sourceColumn": "Band sort",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "lineageTag": "ce3c7309-d94c-5afb-97c6-c0ac3cd0c837",
+            "isHidden": true
+          },
+          {
+            "name": "Contact band",
+            "sourceColumn": "Contact band",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "lineageTag": "40ae6249-e198-5821-8eed-f6cbfeaffadc",
+            "sortByColumn": "Band sort"
+          },
+          {
+            "name": "Prior outcome",
+            "sourceColumn": "Prior outcome",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "lineageTag": "df2339a2-0b65-5083-8f26-c47965210f08"
+          },
+          {
+            "name": "Last contact month",
+            "sourceColumn": "Last contact month",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "lineageTag": "48642615-673c-5423-b27f-54eb677d1bd2",
+            "sortByColumn": "Month sort"
+          },
+          {
+            "name": "Month sort",
+            "sourceColumn": "Month sort",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "lineageTag": "1dec9297-b363-57d2-aed1-44e2f68e96ab",
+            "isHidden": true
+          },
+          {
+            "name": "Prior contact group",
+            "sourceColumn": "Prior contact group",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "lineageTag": "b61532d7-601d-5f66-bf29-87cb66471a97"
+          },
+          {
+            "name": "Record count",
+            "sourceColumn": "Record count",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "lineageTag": "110e5c3b-cff7-5d48-98ae-bfc4557819f7",
+            "isHidden": true
+          },
+          {
+            "name": "Subscription count",
+            "sourceColumn": "Subscription count",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "lineageTag": "77c9e310-a5ea-51b5-a577-d37c3a46c380",
+            "isHidden": true
+          },
+          {
+            "name": "Attempt count",
+            "sourceColumn": "Attempt count",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "lineageTag": "7c01dcc3-8b8d-5ef5-9251-a9883b7bc6b5",
+            "isHidden": true
+          },
+          {
+            "name": "Rank value",
+            "sourceColumn": "Rank value",
+            "dataType": "int64",
+            "summarizeBy": "none",
+            "lineageTag": "d9000c65-5472-5c23-a6b5-2a791c786ce9",
+            "isHidden": true
+          },
+          {
+            "name": "Segment",
+            "sourceColumn": "Segment",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "lineageTag": "71da12f8-0c1b-5a52-89ff-2470ea342ed5"
+          },
+          {
+            "name": "Rank scope",
+            "sourceColumn": "Rank scope",
+            "dataType": "string",
+            "summarizeBy": "none",
+            "lineageTag": "5ab36ff7-c3f9-5e9a-b770-6fed5a630f99",
+            "isHidden": true
+          }
+        ],
+        "measures": [
+          {
+            "name": "Eligible records",
+            "expression": "SUM('Campaign'[Record count])",
+            "lineageTag": "0677e06f-1e6f-5a74-92f4-f9ee8ac751e5",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Subscriptions",
+            "expression": "SUM('Campaign'[Subscription count])",
+            "lineageTag": "47212ae2-4e83-5af9-902a-9ca9a4faf6e8",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Recorded attempts",
+            "expression": "SUM('Campaign'[Attempt count])",
+            "lineageTag": "432a81c8-0744-5a9d-81c7-c668f9117d46",
+            "formatString": "#,##0"
+          },
+          {
+            "name": "Conversion",
+            "expression": "DIVIDE([Subscriptions], [Eligible records])",
+            "lineageTag": "dc615e8a-b887-5372-ba9f-198ef6e1ee76",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Attempts per subscription",
+            "expression": "DIVIDE([Recorded attempts], [Subscriptions])",
+            "lineageTag": "bc019f03-cefb-50e0-b684-c13581b5c4b3",
+            "formatString": "#,##0.00"
+          },
+          {
+            "name": "Historical rank",
+            "expression": "SELECTEDVALUE('Campaign'[Rank value])",
+            "lineageTag": "0c3ac2ab-a95c-53bb-99c3-2680b89792d8",
+            "formatString": "0"
+          },
+          {
+            "name": "Conversion card",
+            "expression": "IF(ISBLANK([Conversion]), UNICHAR(8203), FORMAT([Conversion], \"0.00%\"))",
+            "lineageTag": "3944f760-63b3-5d90-9b70-66f0ab159512",
+            "isHidden": true
+          },
+          {
+            "name": "Effort card",
+            "expression": "IF(ISBLANK([Attempts per subscription]), UNICHAR(8203), FORMAT([Attempts per subscription], \"#,##0.00\"))",
+            "lineageTag": "2833cf06-63d1-58ca-8d65-383691b202a5",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Campaign",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    // SQL report_input view. Regenerate with build_powerbi.py after refreshing the notebook.",
+                "    Packed = \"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\",",
+                "    Values = Json.Document(Binary.Decompress(Binary.FromText(Packed, BinaryEncoding.Base64), Compression.Deflate)),",
+                "    Source = Table.FromRows(Values, type table [#\"Contact type\" = nullable text, #\"Band sort\" = nullable text, #\"Contact band\" = nullable text, #\"Prior outcome\" = nullable text, #\"Last contact month\" = nullable text, #\"Month sort\" = nullable text, #\"Prior contact group\" = nullable text, #\"Record count\" = nullable text, #\"Subscription count\" = nullable text, #\"Attempt count\" = nullable text, #\"Rank value\" = nullable text, #\"Segment\" = nullable text, #\"Rank scope\" = nullable text]),",
+                "    Typed = Table.TransformColumnTypes(Source, {{\"Band sort\", Int64.Type}, {\"Month sort\", Int64.Type}, {\"Record count\", Int64.Type}, {\"Subscription count\", Int64.Type}, {\"Attempt count\", Int64.Type}, {\"Rank value\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
