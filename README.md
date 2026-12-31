@@ -69,3 +69,7 @@ Use `data_dictionary.md` for field and KPI definitions, `quality_log.md` for the
 Moro, S., Rita, P., & Cortez, P. (2014). *Bank Marketing* [Dataset]. UCI Machine Learning Repository. The original release notes are in `data/`. The downloader verifies the original CSV against its expected SHA-256, and the notebook regenerates the cleaned records. The tracked data exports are adaptations described in the notebook. [Dataset DOI](https://doi.org/10.24432/C5K306) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 The original release also requests the following citation. Moro, S., Laureano, R., & Cortez, P. (2011). *Using Data Mining for Bank Direct Marketing: An Application of the CRISP-DM Methodology*. European Simulation and Modelling Conference, pp. 117–121. [Paper](https://hdl.handle.net/1822/14838)
+
+## Licence
+
+Code is under the [MIT licence](LICENSE). The source data keeps its own licence.
